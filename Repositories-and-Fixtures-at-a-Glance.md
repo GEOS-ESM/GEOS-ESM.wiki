@@ -6,8 +6,8 @@ The GEOS-ESM organization contains multi repos that are "fixtures". By fixture w
  - [GEOSgcm](https://github.com/GEOS-ESM/GEOSgcm)
  - [GEOSldas](https://github.com/GEOS-ESM/GEOSldas)
  - [MAPL](https://github.com/GEOS-ESM/MAPL)
- - [GEOSctm] (https://github.com/GEOS-ESM/GEOSctm)
- - [GESOfvdycore] (https://github.com/GEOS-ESM/GEOSfvdycore)
+ - [GEOSctm](https://github.com/GEOS-ESM/GEOSctm)
+ - [GESOfvdycore](https://github.com/GEOS-ESM/GEOSfvdycore)
 
 # Infrastructure
 
