@@ -10,6 +10,7 @@ The GEOS-ESM organization contains multi repos that are "fixtures". By fixture w
  - [GESOfvdycore](https://github.com/GEOS-ESM/GEOSfvdycore)
 
 # Infrastructure
+GEOS-ESM contains several infrastructure layers. The most critical are the following:
 
  - [MAPL](https://github.com/GEOS-ESM/MAPL)
  - [ESMA-baselibs](https://github.com/GEOS-ESM/ESMA-Baselibs)
