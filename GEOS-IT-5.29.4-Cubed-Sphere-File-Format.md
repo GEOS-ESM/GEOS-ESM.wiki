@@ -1,2 +1,2 @@
 # Introduction
-75&deg;F
+Testing greek $\alpha$
