@@ -81,3 +81,5 @@ variables:
       KH:scale_factor = 1.f ;
       KH:standard_name = "total_scalar_diffusivity" ;
 ```
+
+# Orientation of the faces in the Cubed-Sphere used by GEOS
