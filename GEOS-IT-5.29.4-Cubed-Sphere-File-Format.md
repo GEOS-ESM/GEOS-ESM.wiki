@@ -4,7 +4,7 @@ which is essentially 6 identical faces that wrap a sphere, with 180x180 grid cel
 per face. The grid used in GEOS is constructed as follows. A cube is inscribed
 in a sphere and let us imagine in Cartesian space the z-axis goes through the
 center of two faces of cube. Since the cubed can be arbitrarily rotated around
-the z-axis we know the longitudes of cube corners are separated by 90◦. Likewise
+the z-axis we know the longitudes of cube corners are separated by 90&deg;. Likewise
 by simple geometry we know the corners of the cube are at a latitude given by
 α = ±sin−1(√1 ). Using this information we can see that the west edge on one 3
 face cube parallel to the z-axis will be defined by a line of constant longitude defined by (θ0 , −α), (θ0 , α) and the east edge will the same shifted by 90◦ . The choice of θ0 is arbitrary. The interior points of the east and west edges are then constructed by computing a constant spacing in latitude for the appropriate resolution. The north and south edges of the face are computed by mirroring the east and west edges across a plane defined by the center of the sphere and the two diagonal corners of the face. This can be done for all 4 equatorial faces of the cube which defines the 6 faces. The grid on each face is defined by great circles that connect opposite edges of each face and is where the gnomonic part or the name comes from. The edges of each face are equally spaced along the sphere, hence the equidistant part of the name. Each face is identical in terms of the cell sizes for a given index on the face and results in a much more uniform grid cell size that a traditional Lat-Lon grid for example. 
