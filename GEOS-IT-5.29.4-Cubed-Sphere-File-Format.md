@@ -82,6 +82,6 @@ variables:
       KH:standard_name = "total_scalar_diffusivity" ;
 ```
 
-# Orientatio
+# Orientation of the faces in the Cubed-Sphere used by GEOS
+
 ![Screen Shot 2022-11-22 at 10 53 17 AM](https://user-images.githubusercontent.com/36893871/203360275-2f907f99-d597-45bf-a45d-a83d91411c06.png)
-n of the faces in the Cubed-Sphere used by GEOS
