@@ -1,2 +1,2 @@
 # Introduction
-75&degF
+75&deg;F
