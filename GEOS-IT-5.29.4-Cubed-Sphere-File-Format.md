@@ -16,3 +16,68 @@ The orientation of the faces used in GEOS can be seen in Figure 1. Note that fac
 words the u direction denotes increasing values of Xdim and the v direction denotes increasing values of Ydim. Also note that this implies the indexing on each face does not line up depending on the face. In other words grid cell (1,1) on face 1 is not adjacent to grid cell (180,1) on face 5. Rather it is adjacent to grid cell (180,180) on face 5 for example.
 
 The cubed-sphere coordinates are not given by a simple formula but the coordinates but are included in the cubed-sphere files produced by GEOS for the user. Below is an ncdump of the dimensions and variables in a GEOS cubed- sphere file to demonstrate the file format used by cubed-sphere output. Each variable is index with 3 indices in the horizontal (as opposed to 2 in a lat-lon grid file); the face number (nf) and the x (Xdim),y (Ydim) index on the face. The lons and lats are the centers of each cell and the corner lons and corner lats are the edges of each cell. Notice that the number of edges on each face is one larger than the number of centers in each direction. Each edge is represented twice by virtue of inclusion in each of the faces it borders.
+
+# Example NCDUMP of a Cubed-Sphere Output File
+```
+dimensions:
+   XCdim = 181 ;
+   Xdim = 180 ;
+   YCdim = 181 ;
+   Ydim = 180 ;
+   lev = 73 ;
+   ncontact = 4 ;
+   nf = 6 ;
+   orientationStrLen = 5 ;
+   time = UNLIMITED ; // (1 currently)
+variables:
+   double Xdim(Xdim) ;
+      Xdim:long_name = "Fake Longitude for GrADS Compatibility" ;
+      Xdim:units = "degrees_east" ;
+   double Ydim(Ydim) ;
+      Ydim:long_name = "Fake Latitude for GrADS Compatibility" ;
+      Ydim:units = "degrees_north" ;
+   int nf(nf) ;
+      nf:axis = "e" ;
+      nf:grads_dim = "e" ;
+      nf:long_name = "cubed-sphere face" ;
+   int ncontact(ncontact) ;
+      ncontact:long_name = "number of contact points" ;
+   int contacts(nf, ncontact) ;
+      contacts:long_name = "adjacent face starting from left side going clockwise" ;
+   int anchor(nf, ncontact, ncontact) ;
+      anchor:long_name = "anchor point" ;
+   double lons(nf, Ydim, Xdim) ;
+      lons:long_name = "longitude" ;
+      lons:units = "degrees_east" ;
+   double lats(nf, Ydim, Xdim) ;
+      lats:long_name = "latitude" ;
+      lats:units = "degrees_north" ;
+   double corner_lons(nf, YCdim, XCdim) ;
+      corner_lons:long_name = "longitude" ;
+      corner_lons:units = "degrees_east" ;
+   double corner_lats(nf, YCdim, XCdim) ;
+      corner_lats:long_name = "latitude" ;
+      corner_lats:units = "degrees_north" ;
+   double lev(lev) ;
+      lev:coordinate = "eta" ;
+      lev:long_name = "vertical level" ;
+      lev:positive = "down" ;
+      lev:standard_name = "model_layers" ;
+      lev:units = "layer" ;
+   int time(time) ;
+      time:begin_date = 20180101 ;
+      time:begin_time = 13000 ;
+      time:long_name = "time" ;
+      time:time_increment = 30000 ;
+      time:units = "minutes since 2018-01-01 01:30:00" ;
+   float KH(time, lev, nf, Ydim, Xdim) ;
+      KH:_FillValue = 1.e+15f ;
+      KH:add_offset = 0.f ;
+      KH:coordinates = "lons lats" ;
+      KH:fmissing_value = 1.e+15f ;
+      KH:grid_mapping = "cubed_sphere" ;
+      KH:long_name = "total_scalar_diffusivity" ;
+      KH:missing_value = 1.e+15f ;
+      KH:scale_factor = 1.f ;
+      KH:standard_name = "total_scalar_diffusivity" ;
+```
