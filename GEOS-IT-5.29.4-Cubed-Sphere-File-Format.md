@@ -11,7 +11,7 @@ face cube parallel to the z-axis will be defined by a line of constant longitude
 
 Note that the literature maybe confusing as they also define an equidistant cubed sphere grid as that obtained by defining an evenly spaced rectilinear grid on each face of the inscribed cube and project those points to the sphere. This is not the grid used by GEOS as it results in a less even size of the cells than the procedure described here.
 
-The orientation of the faces used in GEOS can be seen in Figure 1. Note that faces 3 and 6 are both centered over the poles and the other 4 faces wrap around the globe with the equator bisecting the center of those faces. The N-S lines on the equatorial faces are all constant longitude. The left or west edge of face 1 is a line of constant longitude of -55◦and each of edges of the equatorial faces is spaced by 90◦. The u-v arrows denote how each face is locally indexed; in other
+The orientation of the faces used in GEOS can be seen in Figure 1. Note that faces 3 and 6 are both centered over the poles and the other 4 faces wrap around the globe with the equator bisecting the center of those faces. The N-S lines on the equatorial faces are all constant longitude. The left or west edge of face 1 is a line of constant longitude of -55◦and each of edges of the equatorial faces is spaced by 90&deg;. The u-v arrows denote how each face is locally indexed; in other
 1
 words the u direction denotes increasing values of Xdim and the v direction denotes increasing values of Ydim. Also note that this implies the indexing on each face does not line up depending on the face. In other words grid cell (1,1) on face 1 is not adjacent to grid cell (180,1) on face 5. Rather it is adjacent to grid cell (180,180) on face 5 for example.
 
