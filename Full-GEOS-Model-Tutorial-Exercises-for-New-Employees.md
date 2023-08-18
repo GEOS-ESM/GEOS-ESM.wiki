@@ -30,7 +30,7 @@ animal: cute_kittens
 ```
 
 Now let's to go a gridded component in the model. How about GEOSgcm_GridComp, so open this file in your model source:
-`src/Components/@GEOSgcm_GridComp/GEOS_GcmGridComp.F90`. Let's query for `test_key` in the code and print the value. To do this we will use a call named `MAPL_GetResource` which takes the MAPL object (basically the type we attach to an ESMF Component to store all the extra stuff we need), a key, and returns a value. The value can be of various Fortran intrinsic types. In this example it is a character string.
+`src/Components/@GEOSgcm_GridComp/GEOS_GcmGridComp.F90`. Let's query for `animal:` key in the code and print the value. To do this we will use a call named `MAPL_GetResource` which takes the MAPL object (basically the type we attach to an ESMF Component to store all the extra stuff we need), a key, and returns a value. The value can be of various Fortran intrinsic types. In this example it is a character string.
 
 So find the method named `RUN` and we will add code after this call to `MAPL_GetObjectFromGC` as well as declare a new variable.
 ```
