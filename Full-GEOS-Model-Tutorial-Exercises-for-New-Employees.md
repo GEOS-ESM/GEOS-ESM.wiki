@@ -20,7 +20,7 @@ fscav: 0.2  0.2  0.2  0.2  0.2
 # Molecular weight of species [kg mole-1]
 molecular_weight: 0.1  0.1  0.1  0.1  0.1
 ```
-The `#` is a comment. Note that unlike a more modern format like YAML, the `:` is part of the key name that you will reference when retrieving it.
+The `#` is a comment. Note that unlike a more modern format like YAML, the `:` is part of the key name that you will reference when retrieving it, it not a special character like in this formats.
 ## Retrieving a From the MAPL Resource File
 One way to set and retrieve a value is from the global resource file. In the GEOS model, every component has access to a shared, global resource file that is loaded during a components initialization and can be queried. For most users this is the `AGCM.rc` that you will see in your experiment directory. If you add something here, you can query for it any GEOS component.
 
