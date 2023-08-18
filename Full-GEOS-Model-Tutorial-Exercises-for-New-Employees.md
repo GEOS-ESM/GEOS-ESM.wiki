@@ -64,6 +64,8 @@ character(len=128) :: animal
     VERIFY_(status)
     write(*,*)"The animal is: ",trim(animal)
 ```
+Now remove the `animal:` line from your AGMC.rc and see what your print shows.
+
 ## Retrieving Directly from a File.
 
 
