@@ -1,5 +1,5 @@
 # Introduction
-These are a series of exercises for new employees. All assume you have built the GEOSgcm fixture and know how to run an experiment. See the GEOSgcm fixture page's wiki for that information. For all these exercise I assume you know how to 
+These are a series of exercises for new employees to demonstrate things you may have to do when developing gridded components in GEOS. All assume you have built the GEOSgcm fixture and know how to run an experiment. See the GEOSgcm fixture page's wiki for that information. For all these exercise I assume you know how to 
 
 * build the GEOSgcm fixture
 * setup an experiment and run it
