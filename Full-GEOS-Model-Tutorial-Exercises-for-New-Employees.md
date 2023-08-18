@@ -13,7 +13,7 @@ fscav: 0.2  0.2  0.2  0.2  0.2
 # Molecular weight of species [kg mole-1]
 molecular_weight: 0.1  0.1  0.1  0.1  0.1
 ```
-
+The `#` is a comment. Note that unlike a more modern format like YAML, the `:` is part of the key name that you will reference when retrieving it.
 
 
 
