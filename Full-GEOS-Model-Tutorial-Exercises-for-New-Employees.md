@@ -67,7 +67,7 @@ character(len=128) :: animal
 Now remove the `animal:` line from your AGMC.rc and see what your print shows.
 
 ## Retrieving Directly from a File.
-If you need to access information from a different file, you must load and query the file using the direct calls to the ESMF_Config class and its methods. See the [ESMF Config documentation](https://earthsystemmodeling.org/docs/release/latest/ESMF_refdoc/node6.html#SECTION06090000000000000000) for the details. You will also find lots of examples in the GEOS code base if your grep around.
+If you need to access information from a different file, you must load that file into and ESMF_Config object and query object using the direct calls to the ESMF_Config class and its methods. See the [ESMF Config documentation](https://earthsystemmodeling.org/docs/release/latest/ESMF_refdoc/node6.html#SECTION06090000000000000000) for the details, they have lots of examples. You will also find lots of examples in the GEOS code base if your grep around.
 
 # Adding a New Export to a Gridded Component and Writing via MAPL History
 
