@@ -14,7 +14,9 @@ fscav: 0.2  0.2  0.2  0.2  0.2
 molecular_weight: 0.1  0.1  0.1  0.1  0.1
 ```
 The `#` is a comment. Note that unlike a more modern format like YAML, the `:` is part of the key name that you will reference when retrieving it.
+## Retrieving a From the MAPL Resource File
 
+## Retrieving Directly from a File.
 
 
 # Adding a New Export to a Gridded Component and Writing via MAPL History
