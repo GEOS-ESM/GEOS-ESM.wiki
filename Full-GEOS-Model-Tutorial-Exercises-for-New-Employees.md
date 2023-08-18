@@ -1,5 +1,5 @@
 # Introduction
-These are a series of exercises for new employees
+These are a series of exercises for new employees. All assume you have built the GEOSgcm fixture and know how to run an experiment. See the GEOSgcm fixture page's wiki for that information.
 
 # Adding and Retrieving a New Item From the Resource File in a Component
 The GEOS model uses the [ESMF Config Class](https://earthsystemmodeling.org/docs/release/latest/ESMF_refdoc/node6.html#SECTION06090000000000000000) as as the primary input format for user input to the GEOS5 model. This format consists of plain ASCII files that can be read and ingested into an internal data structure. The class supports reading key/value pairs and tables. The latter is very infrequently used so we will only demonstrate the former.
