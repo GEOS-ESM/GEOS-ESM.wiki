@@ -29,7 +29,9 @@ So, let's go to your `AGCM.rc` in your experiment. Add new line, it doesn't matt
 test_key: cute_kittens
 ```
 
-Now let's to go a gridded component in the model. How about GEOSgcm_GridComp, so navigate here in your build:
+Now let's to go a gridded component in the model. How about GEOSgcm_GridComp, so open this file in your model source:
+`src/Components/@GEOSgcm_GridComp/GEOS_GcmGridComp.F90`
+
 ## Retrieving Directly from a File.
 
 
