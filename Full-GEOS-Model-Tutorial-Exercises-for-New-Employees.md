@@ -2,7 +2,19 @@
 These are a series of exercises for new employees
 
 # Adding and Retrieving a New Item From the Resource File in a Component
-The GEOS model uses the [ESMF Config Class](https://earthsystemmodeling.org/docs/release/latest/ESMF_refdoc/node6.html#SECTION06090000000000000000) as as the primary input format currently.
+The GEOS model uses the [ESMF Config Class](https://earthsystemmodeling.org/docs/release/latest/ESMF_refdoc/node6.html#SECTION06090000000000000000) as as the primary input format for user input to the GEOS5 model. This format consists of plain ASCII files that can be read and ingested into an internal data structure. The class supports reading key/value pairs and tables. The latter is very infrequently used so we will only demonstrate the former.
+
+A simple example might look like this.
+```
+# clay fraction scaling factor
+soil_clay_factor: 1.0
+# Scavenging efficiency per bin [km-1]
+fscav: 0.2  0.2  0.2  0.2  0.2
+# Molecular weight of species [kg mole-1]
+molecular_weight: 0.1  0.1  0.1  0.1  0.1
+```
+
+
 
 
 # Adding a New Export to a Gridded Component and Writing via MAPL History
