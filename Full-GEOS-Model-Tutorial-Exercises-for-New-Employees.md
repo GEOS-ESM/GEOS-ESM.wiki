@@ -6,7 +6,7 @@ These are a series of exercises for new employees. All assume you have built the
 * make a source code modification and rebuild the model
 * rerun your experiment with the new executable you produced
 
-So before proceeding make sure all these are true and you have an experiment setup.
+So before proceeding make sure all these are true and you have an experiment setup. I recommend a small one like c12 and that you use the debug build.
 
 # Adding and Retrieving a New Item From the Resource File in a Component
 The GEOS model uses the [ESMF Config Class](https://earthsystemmodeling.org/docs/release/latest/ESMF_refdoc/node6.html#SECTION06090000000000000000) as as the primary input format for user input to the GEOS5 model. This format consists of plain ASCII files that can be read and ingested into an internal data structure. The class supports reading key/value pairs and tables. The latter is very infrequently used so we will only demonstrate the former.
