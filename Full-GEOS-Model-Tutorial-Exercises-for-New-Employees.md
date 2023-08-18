@@ -26,12 +26,44 @@ One way to set and retrieve a value is from the global resource file. In the GEO
 
 So, let's go to your `AGCM.rc` in your experiment. Add new line, it doesn't matter where you do it. Let's at this:
 ```
-test_key: cute_kittens
+animal: cute_kittens
 ```
 
 Now let's to go a gridded component in the model. How about GEOSgcm_GridComp, so open this file in your model source:
-`src/Components/@GEOSgcm_GridComp/GEOS_GcmGridComp.F90`
+`src/Components/@GEOSgcm_GridComp/GEOS_GcmGridComp.F90`. Let's query for `test_key` in the code and print the value. To do this we will use a call named `MAPL_GetResource` which takes the MAPL object (basically the type we attach to an ESMF Component to store all the extra stuff we need), a key, and returns a value. The value can be of various Fortran intrinsic types. In this example it is a character string.
 
+So find the method named `RUN` and we will add code after this call to `MAPL_GetObjectFromGC` as well as declare a new variable.
+```
+    call MAPL_GetObjectFromGC ( GC, MAPL, RC=STATUS)
+    VERIFY_(STATUS)
+```
+
+We will add this:
+```
+# in the declaration section
+character(len=128) :: animal
+# now find GetObjectFrom GC and add
+    call MAPL_GetObjectFromGC ( GC, MAPL, RC=STATUS)
+    VERIFY_(STATUS)
+    call MAPL_GetResource(MAPL,animal,"animal:",rc=status)
+    VERIFY_(status)
+    write(*,*)"The animal is: ",trim(animal)
+```
+Rebuild your code and rerun your experiment, make sure you see the print. The MAPL_GetResource call queries the global resource file, so you could add this call in ANY component in the GEOS model and retrieve `animals:` Note that the key has the `:` in it. If you are used to YAML or JSON this will seem strange.
+
+Now what if you forgot to add `animals:` to the `AGCM.rc` file? Try it and see.
+
+Ok your model should have crashed. What can we do to stop that so if someone didn't add it we can provide a default. We can just modify the code to this:
+```
+# in the declaration section
+character(len=128) :: animal
+# now find GetObjectFrom GC and add
+    call MAPL_GetObjectFromGC ( GC, MAPL, RC=STATUS)
+    VERIFY_(STATUS)
+    call MAPL_GetResource(MAPL,animal,"animal:",default="cute puppies",rc=status)
+    VERIFY_(status)
+    write(*,*)"The animal is: ",trim(animal)
+```
 ## Retrieving Directly from a File.
 
 
