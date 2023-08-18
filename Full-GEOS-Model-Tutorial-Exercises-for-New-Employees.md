@@ -30,7 +30,7 @@ animal: cute_kittens
 ```
 
 Now let's to go a gridded component in the model. How about GEOSgcm_GridComp, so open this file in your model source:
-`src/Components/@GEOSgcm_GridComp/GEOS_GcmGridComp.F90`. Let's query for `animal:` key in the code and print the value. To do this we will use a call named `MAPL_GetResource` which takes the MAPL object (basically the type we attach to an ESMF Component to store all the extra stuff we need), a key, and returns a value. The value can be of various Fortran intrinsic types. In this example it is a character string.
+`src/Components/@GEOSgcm_GridComp/GEOS_GcmGridComp.F90`. Let's query for `animal:` key in the code and print the value. To do this we will use a call named `MAPL_GetResource` which it a wrapper for the ESMF_Config class and allow access to the global configuration file.  It takes the MAPL object (basically the type we attach to an ESMF Component to store all the extra stuff we need), a key, and returns a value. The value can be of various Fortran intrinsic types. In this example it is a character string. I
 
 So find the method named `RUN` and we will add code after this call to `MAPL_GetObjectFromGC` as well as declare a new variable.
 ```
@@ -67,7 +67,7 @@ character(len=128) :: animal
 Now remove the `animal:` line from your AGMC.rc and see what your print shows.
 
 ## Retrieving Directly from a File.
-
+If you need to access information from a different file, you must load and query the file using the direct calls to the ESMF_Config class and its methods. See the [ESMF Config documentation](https://earthsystemmodeling.org/docs/release/latest/ESMF_refdoc/node6.html#SECTION06090000000000000000) for the details.
 
 # Adding a New Export to a Gridded Component and Writing via MAPL History
 
