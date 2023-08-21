@@ -12,7 +12,7 @@ Note there is a separate MAPL tutorial that demonstrates similar concepts that b
 
 [MAPL Tutorials](https://github.com/GEOS-ESM/MAPL/wiki/Proposed-MAPL-Tutorial-Outline)
 
-The following is the recommended order that you should do the code tutorials. I will reiterate again, your should have a small experiment setup for this. Ideally a c12 resolution. To set this up on Discover see these instructions: PUT A LINK HERE.
+The following is the recommended order that you should do the code tutorials. I will reiterate again, your should have a small experiment setup for this. Ideally a c12 resolution. To set this up on Discover see these instructions: PUT A LINK HERE WHERE WE SHOW THEM HOW TO MAKE A ONE DAY C12 EXPERIMENT AND GET THE RESTARTS FROM MATTS DIRECTORIES.
 Finally you will want to run this experiment in an INTERACTIVE batch job so you can change the input files and re-run the experiment. If you listened and setup a c12 experiment you will only need a single node.
 # [Adding and Retrieving a New Item From the RC File](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS-Tutorial:-Add-and-Retrieving-Item-from-RC-file)
 # [Adding a New Export to a Gridded Component and Outputting in History](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS%E2%80%90Tutorial:-Adding-a-New-Export-to-a-Gridded-Component-and-Writing-via-MAPL-History)
