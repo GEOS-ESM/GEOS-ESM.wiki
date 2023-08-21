@@ -37,8 +37,6 @@ Let's unpack the above. `MAPL_GetPointer` is a helper function to retrieve an ES
 
 Rebuild your GEOSgcm.x executable.
 
-# Using the Automatic Code Generator (ACG)
-
 # Adding the Export to a History Collection
 Now that you have added a new export you can write it out via History. For now let's make a new collection for these two fields. In your experiment edit your `HISTORY.rc`. Note I am assuming you setup an experiment with gcm_setup. Look for these lines in the `HISTORY.rc` file:
 ```
@@ -82,3 +80,5 @@ COLLECTIONS: 'geosgcm_newsol
 ```
 Now run your experiment with the new executable and `HISTORY.rc` file. You should see a new file being created every hour with the string geosgcm_newsol in it. Use your favorite utility to look at the file and confirm that you have 2 variables in the file, one named
 `solar_2d` and another named `new_solar_3d`. You should see that the `long_name` and `units` matched what was in your `MAPL_AddExportSpec` and that values of both are 17.0 in the file.
+
+# Using the MAPL Automatic Code Generator to Add Fields to a Component
