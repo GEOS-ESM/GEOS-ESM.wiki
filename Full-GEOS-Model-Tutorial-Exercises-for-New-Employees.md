@@ -8,6 +8,7 @@ These are a series of exercises for new employees to demonstrate things you may 
 
 So before proceeding make sure all these are true and you have an experiment setup. I recommend a small one like c12 and that you use the debug build.
 
+The following is the recommended order that you should do the code tutorials.
 # [Adding and Retrieving a New Item From the RC File](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS-Tutorial:-Add-and-Retrieving-Item-from-RC-file)
 # [Adding a New Export to a Gridded Component and Outputting in History](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS%E2%80%90Tutorial:-Adding-a-New-Export-to-a-Gridded-Component-and-Writing-via-MAPL-History)
 
