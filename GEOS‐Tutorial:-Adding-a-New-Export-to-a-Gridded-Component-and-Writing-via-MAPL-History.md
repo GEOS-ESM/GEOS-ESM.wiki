@@ -69,6 +69,7 @@ COLLECTIONS: 'geosgcm_prog'
              'geosgcm_tend'
 ```
 This is the list of collections or group fields that will be written to distant file streams. Add your new collection like so, where you put it is irrelevant. I'll put it at the top:
+```
 COLLECTIONS: 'geosgcm_newsol
              'geosgcm_prog'
 #             'prog.eta'
