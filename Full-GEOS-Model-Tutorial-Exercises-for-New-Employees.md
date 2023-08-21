@@ -8,7 +8,7 @@ These are a series of exercises for new employees to demonstrate things you may 
 
 So before proceeding make sure all these are true and you have an experiment setup. I recommend a small one like c12 and that you use the debug build.
 
-# [Adding and Retrieving a New Item From a Resource File](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS-Tutorial-%E2%80%90-Add-and-Retrieving-Item-from-RC-file)
+# [Adding and Retrieving a New Item From the RC File](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS-Tutorial:-Add-and-Retrieving-Item-from-RC-file)
 # Adding a New Export to a Gridded Component and Writing via MAPL History
 
 # Adding a New Import/Export to a Gridded Component
