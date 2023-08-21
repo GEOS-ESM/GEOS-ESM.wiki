@@ -1,8 +1,8 @@
 # Introduction
-These are a series of exercises for new employees to demonstrate things you may have to do when developing gridded components in GEOS. All assume you have built the GEOSgcm fixture and know how to run an experiment. See the GEOSgcm fixture page's wiki for that information. For all these exercise I assume you know how to 
+These are a series of exercises for new employees to demonstrate things you may have to do when developing gridded components in GEOS. All exercises assume you have built the GEOSgcm fixture and know how to run an experiment. See the GEOSgcm fixture page's wiki for that information. For all these exercise I assume you know how to 
 
 * build the GEOSgcm fixture
-* setup an experiment and run it
+* setup an experiment using gcm_setup.j and run it
 * make a source code modification and rebuild the model
 * rerun your experiment with the new executable you produced
 
@@ -13,7 +13,7 @@ Note there is a separate MAPL tutorial that demonstrates similar concepts that b
 [MAPL Tutorials](https://github.com/GEOS-ESM/MAPL/wiki/Proposed-MAPL-Tutorial-Outline)
 
 The following is the recommended order that you should do the code tutorials. I will reiterate again, your should have a small experiment setup for this. Ideally a c12 resolution. To set this up on Discover see these instructions: PUT A LINK HERE.
-Finally you will want to run this experiment in an INTERACTIVE batch job. If listened at setup a c12 experiment you will only need a single node.
+Finally you will want to run this experiment in an INTERACTIVE batch job. If you listened and setup a c12 experiment you will only need a single node.
 # [Adding and Retrieving a New Item From the RC File](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS-Tutorial:-Add-and-Retrieving-Item-from-RC-file)
 # [Adding a New Export to a Gridded Component and Outputting in History](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS%E2%80%90Tutorial:-Adding-a-New-Export-to-a-Gridded-Component-and-Writing-via-MAPL-History)
 
