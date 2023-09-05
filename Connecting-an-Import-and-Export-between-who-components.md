@@ -12,29 +12,26 @@ call MAPL_AddExportSpec(GC, &
   _RC)
 ```
 
+Of course since it is an export, the component that is exporting needs to fill it with data, so lets go to the run method, grab the pointer to the field and set the field to something, for now it is enough to set it to a constant. So find the `RUN` method of the component and add a new variable declaration for the pointer to the field.
 ```
-call MAPL_GetPointer(export,irrad_export_ptr,'irrad_export',_RC)
-irrad_export_pointer = 17.0
+real, pointer :: solar_export_ptr(:,:,:)
 ```
-Now add an export in the solar component, so edit this file `src/Components/@GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSphysics_GridComp/@GEOSradiation_GridComp/GEOSirrad_GridComp/GEOS_IrradGridComp.F90`. Look around for all the `MAPL_AddIMport` calls in the `SetService` and lets add a new one:
+Can you explain why I declared a 3D pointer there. If not, you didn't pay enough attention in the last exercise. Let's use `MAPL_GetPointer` to get the pointer to field and set it to a constant. In the executable section (you can just put this right after the variable declarations) add this:
 ```
-call MAPL_AddexportSpec(GC, &
-  SHORT_NAME = 'irrad_export', &
+call MAPL_GetPointer(export,solar_export_ptr,'solar_export',_RC)
+solar_export_pointer = 17.0
+```
+
+
+Now add an import in the irrad component, so edit this file `src/Components/@GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSphysics_GridComp/@GEOSradiation_GridComp/GEOSirrad_GridComp/GEOS_IrradGridComp.F90`. Look around for all the `MAPL_AddIMport` calls in the `SetService` and lets add a new one:
+```
+call MAPL_AddImportSpec(GC, &
+  SHORT_NAME = 'irrad_Import', &
   LONG_NAME = 'NA', &
   UNITS = 'NA' , &
   DIMS = MAPL_DimsHorzVert, &
   VLOCATION = MAPL_VLocationCenter,
   _RC)
-```
-
-Of course since it is an export, the component that is exporting needs to fill it with data, so lets go to the run method, grab the pointer to the field and set the field to something, for now it is enough to set it to a constant. So find the `RUN` method of the component and add a new variable declaration for the pointer to the field.
-```
-real, pointer :: iradd_export_ptr(:,:,:)
-```
-Can you explain why I declared a 3D pointer there. If not, you didn't pay enough attention in the last exercise. Let's use `MAPL_GetPointer` to get the pointer to field and set it to a constant. In the executable section (you can just put this right after the variable declarations) add this:
-```
-call MAPL_GetPointer(export,irrad_export_ptr,'irrad_export',_RC)
-irrad_export_pointer = 17.0
 ```
 
 Finally we need to add `MAPL_AddConnectivity` in their parent component which is here: `src/Components/@GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSphysics_GridComp/@GEOSradiation_GridComp/GEOS_RadiationGridComp.F90`. In the `SetServices` section let's add this code. Note this needs to be after all the `MAPL_AddChild` and `MAPL_AddExportSpec` calls but before the call to `MAPL_GenericSetServices`. Add this code:
