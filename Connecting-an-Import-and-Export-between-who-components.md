@@ -26,7 +26,7 @@ solar_export_pointer = 17.0
 Now add an import in the irrad component, so edit this file `src/Components/@GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSphysics_GridComp/@GEOSradiation_GridComp/GEOSirrad_GridComp/GEOS_IrradGridComp.F90`. Look around for all the `MAPL_AddIMport` calls in the `SetService` and lets add a new one:
 ```
 call MAPL_AddImportSpec(GC, &
-  SHORT_NAME = 'irrad_Import', &
+  SHORT_NAME = 'irrad_import', &
   LONG_NAME = 'NA', &
   UNITS = 'NA' , &
   DIMS = MAPL_DimsHorzVert, &
@@ -36,6 +36,6 @@ call MAPL_AddImportSpec(GC, &
 
 Finally we need to add `MAPL_AddConnectivity` in their parent component which is here: `src/Components/@GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSphysics_GridComp/@GEOSradiation_GridComp/GEOS_RadiationGridComp.F90`. In the `SetServices` section let's add this code. Note this needs to be after all the `MAPL_AddChild` and `MAPL_AddExportSpec` calls but before the call to `MAPL_GenericSetServices`. Add this code:
 ```
-call MAPL_AddConnectivity(GC, SHORT_NAME = ['irrad_export, 'sol_import  '], DST_ID = SOL , SRC_ID = IRR , _RC)
+call MAPL_AddConnectivity(GC, SHORT_NAME = ['irrad_import, 'solar_export  '], DST_ID = IRR , SRC_ID = SOL , _RC)
 ```
 And that its, now add a `MAPL_GetPointer` in the run method of the solar component and ensure that the 
