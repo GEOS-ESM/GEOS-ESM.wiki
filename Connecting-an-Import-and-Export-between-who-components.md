@@ -12,11 +12,6 @@ call MAPL_AddExportSpec(GC, &
   _RC)
 ```
 
-Of course since it is an export, the component that is exporting needs to fill it with data, so lets go to the run method, grab the pointer to the field and set the field to something, for now it is enough to set it to a constant. So find the `RUN` method of the component and add a new variable declaration for the pointer to the field.
-```
-real, pointer :: iradd_export_ptr(:,:,:)
-```
-Can you explain why I declared a 3D pointer there. If not, you didn't pay enough attention in the last exercise. Let's use `MAPL_GetPointer` to get the pointer to field and set it to a constant. In the executable section (you can just put this right after the variable declarations) add this:
 ```
 call MAPL_GetPointer(export,irrad_export_ptr,'irrad_export',_RC)
 irrad_export_pointer = 17.0
