@@ -17,6 +17,6 @@ Finally you will want to run this experiment in an INTERACTIVE batch job so you 
 # [Adding and Retrieving a New Item From the RC File](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS-Tutorial:-Add-and-Retrieving-Item-from-RC-file)
 # [Adding a New Export to a Gridded Component and Outputting in History](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS%E2%80%90Tutorial:-Adding-a-New-Export-to-a-Gridded-Component-and-Writing-via-MAPL-History)
 
-# Adding a New Import/Export to a Gridded Component
+# Adding a New Import/Export to a Connection to a Gridded Component
 
 # Coupling between Ocean/Atmosphere
