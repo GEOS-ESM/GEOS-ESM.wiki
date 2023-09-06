@@ -9,6 +9,7 @@
 ## Presentation 3
 - How set and retrieve parameters from a resource file
 - How to add and use fields in a component
-User exercises
+User exercises:
+
 [How to set and retrieve from the resource file](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS-Tutorial:-Add-and-Retrieving-Item-from-RC-file)
 [How to add a field to the export state and output in History](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS%E2%80%90Tutorial:-Adding-a-New-Export-to-a-Gridded-Component-and-Writing-via-MAPL-History)
