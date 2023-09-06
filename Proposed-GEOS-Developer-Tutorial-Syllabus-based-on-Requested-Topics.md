@@ -7,7 +7,7 @@ User can already
 - Make a code change, rebuild
 - Run said experiment again with the updated code
 
-# MAPL class schedule and links to hands on exercises
+# Class schedule and links to hands on exercises
 ## Presentation 1: MAPL and ESMF Overview
 - What is the GEOS model
 - Basic ESMF overview (very broad)
