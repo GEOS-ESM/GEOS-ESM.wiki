@@ -32,6 +32,8 @@ Exercise 2
 - MAPL Connectivities
 - MAPL import/export propagation and TerminateImport
 
+User Exercises:
+
 Exercise 4
 [Remaining MAPL Tutorials 4 and 5](https://github.com/GEOS-ESM/MAPL/blob/main/tutorial/README.md)
 
