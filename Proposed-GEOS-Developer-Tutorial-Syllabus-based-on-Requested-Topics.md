@@ -8,14 +8,14 @@ User can already
 - Run said experiment again with the updated code
 
 # MAPL class schedule and links to hands on exercises
-## Presentation 1
+## Presentation 1: MAPL and ESMF Overview
 - What is the GEOS model
 - Basic ESMF overview (very broad)
 - MAPL, what is it, why do we need it, what does it provide (very broadly)
-## Presentation 2
+## Presentation 2: The GEOS Model
 - GEOS component hierarchy and what components are on what grids
 - Special MAPL components and their input files (Cap/History/ExtData)
-## Presentation 3
+## Presentation 3: Modeling a Component
 - How set and retrieve parameters from a resource file
 - How to add and use fields in a component
 
@@ -30,7 +30,7 @@ Exercise 1
 Exercise 2
 [How to add a field to the export state and output in History](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS%E2%80%90Tutorial:-Adding-a-New-Export-to-a-Gridded-Component-and-Writing-via-MAPL-History)
 
-### Presentation 4
+### Presentation 4: Information Flow Between Components
 - MAPL Connectivities
 - MAPL import/export propagation and TerminateImport
 
@@ -43,7 +43,7 @@ Exercise 5
 [Connecting an import and export](https://github.com/GEOS-ESM/GEOS-ESM/wiki/Connecting-an-Import-and-Export-between-who-components)
 
 
-### Presentation 5
+### Presentation 5: Special Coupling
 - Coupling components on different grids (atoms/ocean) and (atmos/surface)
 
 ### Any other topics for other presentations people want?
