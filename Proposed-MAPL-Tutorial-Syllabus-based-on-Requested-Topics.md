@@ -12,7 +12,7 @@ All this assumes the user can
 - MAPL, what is it, why do we need it, what does it provide (very broadly)
 ## Presentation 2
 - GEOS component hierarchy and what components are on what grids
-- Special MAPL components
+- Special MAPL components and their input files (Cap/History/ExtData)
 ## Presentation 3
 - How set and retrieve parameters from a resource file
 - How to add and use fields in a component
