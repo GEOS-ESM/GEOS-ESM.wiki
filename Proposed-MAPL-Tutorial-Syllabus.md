@@ -16,6 +16,7 @@ All this assumes the user can
 ## Presentation 3
 - How set and retrieve parameters from a resource file
 - How to add and use fields in a component
+
 User exercises:
 
 Exercise 0
