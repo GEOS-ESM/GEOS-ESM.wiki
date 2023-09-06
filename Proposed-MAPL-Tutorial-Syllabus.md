@@ -33,3 +33,6 @@ Exercise 2
 
 Exercise 4
 [Remaining MAPL Tutorials](https://github.com/GEOS-ESM/MAPL/blob/main/tutorial/README.md)
+
+Exercise 5
+[Connecting an import and export](https://github.com/GEOS-ESM/GEOS-ESM/wiki/Connecting-an-Import-and-Export-between-who-components)
