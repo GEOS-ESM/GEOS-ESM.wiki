@@ -42,3 +42,7 @@ Exercise 5
 - Coupling components on different grids (atoms/ocean) and (atmos/surface)
 
 ### Any other topics for other presentations people want?
+- Callbacks
+- Checkpoint/restart subulties
+- ESMF regridding
+- ???
