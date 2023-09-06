@@ -44,7 +44,7 @@ Exercise 5
 
 
 ### Presentation 5: Special Coupling
-- Coupling components on different grids (atoms/ocean) and (atmos/surface)
+- Coupling components on different grids (atoms/ocean) and (atmos/surface), or how do the GEOSgcm_GridComp and the GEOSSurface_GridComp work
 
 ### Any other topics for other presentations people want?
 - Callbacks
