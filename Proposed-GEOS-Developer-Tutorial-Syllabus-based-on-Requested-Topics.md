@@ -15,7 +15,7 @@ User can already
 ## Presentation 2: The GEOS Model
 - GEOS component hierarchy and what components are on what grids
 - Special MAPL components and their input files (Cap/History/ExtData)
-## Presentation 3: Modeling a Component
+## Presentation 3: Modifying a Component
 - How set and retrieve parameters from a resource file
 - How to add and use fields in a component
 
