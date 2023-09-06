@@ -19,7 +19,7 @@ All this assumes the user can
 User exercises:
 
 Exercise 0
-[MAPL Tutorials](https://github.com/GEOS-ESM/MAPL/blob/main/tutorial/README.md)
+[MAPL Tutorials 1 to 3](https://github.com/GEOS-ESM/MAPL/blob/main/tutorial/README.md)
 
 Exercise 1
 [How to set and retrieve from the resource file](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS-Tutorial:-Add-and-Retrieving-Item-from-RC-file)
@@ -32,7 +32,7 @@ Exercise 2
 - MAPL import/export propagation and TerminateImport
 
 Exercise 4
-[Remaining MAPL Tutorials](https://github.com/GEOS-ESM/MAPL/blob/main/tutorial/README.md)
+[Remaining MAPL Tutorials 4 and 5](https://github.com/GEOS-ESM/MAPL/blob/main/tutorial/README.md)
 
 Exercise 5
 [Connecting an import and export](https://github.com/GEOS-ESM/GEOS-ESM/wiki/Connecting-an-Import-and-Export-between-who-components)
