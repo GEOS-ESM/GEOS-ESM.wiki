@@ -1,7 +1,7 @@
 All this assumes the user can 
 - [Build the GEOS model](https://github.com/GEOS-ESM/GEOSgcm/wiki)
 - [Make an experiment (preferably c12)](https://github.com/GEOS-ESM/GEOSgcm/wiki/Setting-up-an-AMIP-Experiment)
-- Run said c12 experiment for a day
+- [Run experiment (c12!!!!)](https://github.com/GEOS-ESM/GEOSgcm/wiki/Running-an-AMIP-Experiment)
 - Make a code change, rebuild
 - Run said c12 experiment again with the updated code
 
