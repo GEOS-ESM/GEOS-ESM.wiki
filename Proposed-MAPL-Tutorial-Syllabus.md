@@ -19,3 +19,10 @@ Exercise 1
 
 Exercise 2
 [How to add a field to the export state and output in History](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS%E2%80%90Tutorial:-Adding-a-New-Export-to-a-Gridded-Component-and-Writing-via-MAPL-History)
+
+### Presentation 4
+- MAPL Connectivities
+- MAPL import/export propagation and TerminateImport
+
+Exercise 4
+[Remaining MAPL Tutorials](https://github.com/GEOS-ESM/MAPL/blob/main/tutorial/README.md)
