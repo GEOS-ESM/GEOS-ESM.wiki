@@ -11,6 +11,9 @@
 - How to add and use fields in a component
 User exercises:
 
+Exercise 0
+[MAPL Tutorials](https://github.com/GEOS-ESM/MAPL/blob/main/tutorial/README.md)
+
 Exercise 1
 [How to set and retrieve from the resource file](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS-Tutorial:-Add-and-Retrieving-Item-from-RC-file)
 
