@@ -3,7 +3,7 @@
 User can already 
 - [Build the GEOS model](https://github.com/GEOS-ESM/GEOSgcm/wiki)
 - [Make an experiment (instructions are for c48, but recommend even smaller, like c12)](https://github.com/GEOS-ESM/GEOSgcm/wiki/Setting-up-an-AMIP-Experiment)
-- [Run experiment for a day](https://github.com/GEOS-ESM/GEOSgcm/wiki/Running-an-AMIP-Experiment)
+- [Run experiment for a day and ONLY a day](https://github.com/GEOS-ESM/GEOSgcm/wiki/Running-an-AMIP-Experiment)
 - Make a code change, rebuild
 - Run said experiment again with the updated code
 
