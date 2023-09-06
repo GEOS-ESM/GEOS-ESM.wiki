@@ -1,9 +1,9 @@
 All this assumes the user can 
 - [Build the GEOS model](https://github.com/GEOS-ESM/GEOSgcm/wiki)
-- [Make an experiment (preferably c12)](https://github.com/GEOS-ESM/GEOSgcm/wiki/Setting-up-an-AMIP-Experiment)
-- [Run experiment (c12!!!!)](https://github.com/GEOS-ESM/GEOSgcm/wiki/Running-an-AMIP-Experiment)
+- [Make an experiment (instructions are for c48, but recommend even smaller, like c12)](https://github.com/GEOS-ESM/GEOSgcm/wiki/Setting-up-an-AMIP-Experiment)
+- [Run experiment for a day](https://github.com/GEOS-ESM/GEOSgcm/wiki/Running-an-AMIP-Experiment)
 - Make a code change, rebuild
-- Run said c12 experiment again with the updated code
+- Run said cexperiment again with the updated code
 
 # MAPL class schedule and links to hands on exercises
 ## Presentation 1
