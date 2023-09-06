@@ -36,3 +36,9 @@ Exercise 4
 
 Exercise 5
 [Connecting an import and export](https://github.com/GEOS-ESM/GEOS-ESM/wiki/Connecting-an-Import-and-Export-between-who-components)
+
+
+### Presentation 5
+- Coupling components on different grids (atoms/ocean) and (atmos/surface)
+
+### Any other topics for other presentations people want?
