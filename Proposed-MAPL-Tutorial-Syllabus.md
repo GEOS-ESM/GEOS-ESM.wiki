@@ -1,3 +1,10 @@
+All this assumes the user can 
+- Build the GEOS model
+- Make a c12 experiment
+- Run said c12 experiment for a day
+- Make a code change, rebuild
+- Run said c12 experiment again with the updated code
+
 # MAPL class schedule and links to hands on exercises
 ## Presentation 1
 - What is the GEOS model
