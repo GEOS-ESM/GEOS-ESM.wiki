@@ -1,3 +1,14 @@
 # MAPL class schedule and links to hands on exercises
-- Presentation 1
-- Presentation 2
+## Presentation 1
+- What is the GEOS model
+- Basic ESMF overview (very broad)
+- MAPL, what is it, why do we need it, what does it provide (very broadly)
+## Presentation 2
+- GEOS component hierarchy and what components are on what grids
+- Special MAPL components
+## Presentation 3
+- How set and retrieve parameters from a resource file
+- How to add and use fields in a component
+User exercises
+[How to set and retrieve from the resource file](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS-Tutorial:-Add-and-Retrieving-Item-from-RC-file)
+[How to add a field to the export state and output in History](https://github.com/GEOS-ESM/GEOS-ESM/wiki/GEOS%E2%80%90Tutorial:-Adding-a-New-Export-to-a-Gridded-Component-and-Writing-via-MAPL-History)
