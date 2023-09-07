@@ -1,10 +1,12 @@
 # Introduction
 These are a series of exercises for new employees to demonstrate things you may have to do when developing gridded components in GEOS. All exercises assume you have built the GEOSgcm fixture and know how to run an experiment. See the GEOSgcm fixture page's wiki for that information. For all these exercise I assume you know how to 
 
-* build the GEOSgcm fixture
-* setup an experiment using gcm_setup.j and run it
+* build the [GEOSgcm fixture](https://github.com/GEOS-ESM/GEOSgcm/)
+* setup an experiment using `gcm_setup` and run it
 * make a source code modification and rebuild the model
 * rerun your experiment with the new executable you produced
+
+The first two steps above are covered in the [GEOSgcm wiki](https://github.com/GEOS-ESM/GEOSgcm/wiki). That page is comprehensive on how to set things up for working at NCCS, building GEOSgcm, and then pages on [setting up](https://github.com/GEOS-ESM/GEOSgcm/wiki/Setting-up-an-AMIP-Experiment) and [running](https://github.com/GEOS-ESM/GEOSgcm/wiki/Running-an-AMIP-Experiment) a short GEOSgcm run.
 
 So before proceeding make sure all these are true and you have an experiment setup. I recommend a small one like c12 and that you use the debug build.
 
