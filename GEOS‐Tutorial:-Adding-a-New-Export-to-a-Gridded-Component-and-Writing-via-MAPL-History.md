@@ -53,6 +53,7 @@ and lets add this above them.
   geosgcm_newsol.frequency:        010000
   geosgcm_newsol.fields:           'new_solar_2D' , 'SOLAR' , 'solar_2d'
                                  'new_solar_3D' , 'SOLAR'
+                        ::
 ```
 This tell the MAPL History component to add a new collection with 2 fields, `new_solar_2D` and `new_solar_3D` but in the case of `new_solar_2D`, the extra column tells it to rename it `solar_2d` in the file.
 and finally near the top you should see lines that look like this:
