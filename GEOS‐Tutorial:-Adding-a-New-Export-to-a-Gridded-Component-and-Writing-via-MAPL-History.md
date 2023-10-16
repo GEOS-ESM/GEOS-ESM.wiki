@@ -28,8 +28,8 @@ real, pointer :: new_solar_2d(:,:), new_solar_3d(:,:,:)
 ```
 Then let's add some code to retrieve the pointers to these fields and put something in them. Do this RIGHT AFTER THE VARIABLE DECLARATION SECTION like so:
 ```
-call MAPL_GetPointer(export,new_solar_2d,'new_solar_2d',_RC)
-call MAPL_GetPointer(export,new_solar_3d,'new_solar_3d',_RC)
+call MAPL_GetPointer(export,new_solar_2d,'new_solar_2D',_RC)
+call MAPL_GetPointer(export,new_solar_3d,'new_solar_3D',_RC)
 if (associated(new_solar_2d)) new_solar_2d = 17.0
 if (associated(new_solar_2d)) new_solar_3d = 17.0
 ```
