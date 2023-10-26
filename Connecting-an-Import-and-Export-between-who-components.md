@@ -23,7 +23,7 @@ solar_export_ptr = 17.0
 ```
 
 
-Now add an import in the irrad component, so edit this file `src/Components/@GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSphysics_GridComp/@GEOSradiation_GridComp/GEOSirrad_GridComp/GEOS_IrradGridComp.F90`. Look around for all the `MAPL_AddIMport` calls in the `SetService` and lets add a new one:
+Now add an import in the irrad component, so edit this file `src/Components/@GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSphysics_GridComp/@GEOSradiation_GridComp/GEOSirrad_GridComp/GEOS_IrradGridComp.F90`. Look around for all the `MAPL_AddImport` calls in the `SetService` and lets add a new one:
 ```
 call MAPL_AddImportSpec(GC, &
   SHORT_NAME = 'irrad_import', &
