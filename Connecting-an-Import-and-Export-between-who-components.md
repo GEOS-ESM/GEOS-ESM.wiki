@@ -4,7 +4,7 @@ In this tutorial we will go over a practical example of how to connect an import
 In this exercise we will add an export field to the solar component and an import to the Irrad component and connect these at the common parent the radiation component. First let us edit the solar gridded component which can be found here in your model checkout: `src/Components/@GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSphysics_GridComp/@GEOSradiation_GridComp/GEOSsolar_GridComp/GEOS_SolarGridComp.F90`. Find the last `MAPL_AddExport` call and let's add another one. Lets add this code:
 ```
 call MAPL_AddExportSpec(GC, &
-  SHORT_NAME = 'sol_export', &
+  SHORT_NAME = 'solar_export', &
   LONG_NAME = 'NA', &
   UNITS = 'NA' , &
   DIMS = MAPL_DimsHorzVert, &
