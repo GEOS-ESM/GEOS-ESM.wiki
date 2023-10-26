@@ -19,7 +19,7 @@ real, pointer :: solar_export_ptr(:,:,:)
 Can you explain why I declared a 3D pointer there. If not, you didn't pay enough attention in the last exercise. Let's use `MAPL_GetPointer` to get the pointer to field and set it to a constant. In the executable section (you can just put this right after the variable declarations) add this:
 ```
 call MAPL_GetPointer(export,solar_export_ptr,'solar_export',_RC)
-solar_export_pointer = 17.0
+solar_export_ptr = 17.0
 ```
 
 
