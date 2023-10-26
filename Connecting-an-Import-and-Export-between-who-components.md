@@ -40,3 +40,5 @@ call MAPL_AddConnectivity(GC, SHORT_NAME = ['irrad_import, 'solar_export  '], DS
 ```
 
 And that its, now add a `MAPL_GetPointer` in the run method of the irrad component and ensure that the irrad_import field is set to the same constant the export we added was set to in solar.
+# Adding a connection between a parent's child on one side and parent's grandchild on the other side
+To be filled in.
