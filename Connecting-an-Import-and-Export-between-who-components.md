@@ -40,5 +40,12 @@ call MAPL_AddConnectivity(GC, SRC_NAME = ['solar_export'], DST_NAME = ['irrad_im
 ```
 
 And that its, now add a `MAPL_GetPointer` in the run method of the irrad component and ensure that the irrad_import field is set to the same constant the export we added was set to in solar.
+# Adding a connection between two fields in Solar and Irrad components when the import/export have the same names
+Now try adding and an import and export in Irrad and Solar again, but this time give them the same name, lets say the name of both is "my_little_export".
+Now you can connect them using this overload of `MAPL_AddConnectivity` by making the call in the radiation component:
+```
+call MAPL_AddConnectivity(GC, SHORT_NAME = ['my_little_export'], DST_ID = IRR , SRC_ID = SOL , _RC)
+```
+This says connect and import/export pair when both have SAME NAME. See how it is different than the previous example. 
 # Adding a connection between a parent's child on one side and parent's grandchild on the other side
 To be filled in.
