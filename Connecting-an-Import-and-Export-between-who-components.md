@@ -1,6 +1,6 @@
 # Introduction
 In this tutorial we will go over a practical example of how to connect an import and an export in two components. 
-# Adding a connection between two fields in Solar and Irrad components
+# Adding a connection between two fields in Solar and Irrad components when the import/export have different names
 In this exercise we will add an export field to the solar component and an import to the Irrad component and connect these at the common parent the radiation component. First let us edit the solar gridded component which can be found here in your model checkout: `src/Components/@GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSphysics_GridComp/@GEOSradiation_GridComp/GEOSsolar_GridComp/GEOS_SolarGridComp.F90`. Find the last `MAPL_AddExport` call and let's add another one. Lets add this code:
 ```
 call MAPL_AddExportSpec(GC, &
@@ -36,7 +36,7 @@ call MAPL_AddImportSpec(GC, &
 
 Finally we need to add `MAPL_AddConnectivity` in their parent component which is here: `src/Components/@GEOSgcm_GridComp/GEOSagcm_GridComp/GEOSphysics_GridComp/@GEOSradiation_GridComp/GEOS_RadiationGridComp.F90`. In the `SetServices` section let's add this code. Note this needs to be after all the `MAPL_AddChild` and `MAPL_AddExportSpec` calls but before the call to `MAPL_GenericSetServices`. Add this code:
 ```
-call MAPL_AddConnectivity(GC, SHORT_NAME = ['irrad_import', 'solar_export'], DST_ID = IRR , SRC_ID = SOL , _RC)
+call MAPL_AddConnectivity(GC, SRC_NAME = ['solar_export'], DST_NAME = ['irrad_import1], DST_ID = IRR , SRC_ID = SOL , _RC)
 ```
 
 And that its, now add a `MAPL_GetPointer` in the run method of the irrad component and ensure that the irrad_import field is set to the same constant the export we added was set to in solar.
