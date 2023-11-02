@@ -30,7 +30,7 @@ call MAPL_AddImportSpec(GC, &
   LONG_NAME = 'NA', &
   UNITS = 'NA' , &
   DIMS = MAPL_DimsHorzVert, &
-  VLOCATION = MAPL_VLocationCenter,
+  VLOCATION = MAPL_VLocationCenter, &
   _RC)
 ```
 
