@@ -3,7 +3,7 @@ Most GEOS repositories have a primare "protected" branch called `main`.   A few 
 When a new feature or bug fix is contemplated, the first step should be to create an issue in the corresponding GitHub repository.  When created, the issue will then have a number `#xxx`.    Development of the feature/fix should then be on a branch using the convention:
 `feature/<userid>/#xxx-<description>`   E.g., `feature/tclune/#1723-add-yaml-option-to-history`
 
-When ready, the branch should be pushed to GitHub and then a pull request (PR) is made from the feature branch to the main branch.
+When ready, the branch should be pushed to GitHub and then a pull request (PR) is made from the feature branch to the main branch.   We generally protect `main` from direct pushes.  The gatekeeper for the repository should confirm that all CI tests and necessary code reviews are complete before pressing the merge button.  GitHub itself will generally enforce this if the repo is setup correctly.  Gatekeepers can override in an emergency, but should use this sparingly.
 
 
 ## Repos with a develop branch
