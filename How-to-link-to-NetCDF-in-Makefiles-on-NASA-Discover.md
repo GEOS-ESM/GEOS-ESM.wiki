@@ -17,3 +17,16 @@ We need to tell the makefile two things, where the include directory is and wher
 ```
 BASEDIR = /discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux
 ```
+Next somewhere in your makefile is a line that defines the libraries and include directories that need to be used when compiling and linking, the details of this will depend on the makefile. However, the include directory for NetCDF (assuming you defined BASEDIR) is:
+```
+${BASEDIR}/include/netcdf
+```
+The libraries are more complicated but luckily NetCDF has a command to tell you want needs linked. You can run this executable in baselibs and I will use the same baselibs I have using as an example. Run this executable with this option:
+```
+/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/bin/nf-config --flibs
+```
+This will literally tell you what you need to link to in terms of libraries and will spit out something like this:
+```
+/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/bin/nf-config --flibs
+-L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lnetcdff -lnetcdf -lm -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lnetcdf -ljpeg -lmfhdf -ldf -ljpeg -lhdf5_hl -lhdf5 -lm -lbz2 -lxml2 -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lsz -ljpeg -lgpfs -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lcurl -lssl -lcrypto -lssl -lcrypto -lz -lm -pthread -ldl -lm -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lcurl -lssl -lcrypto -lssl -lcrypto -lz -lm -pthread
+```
