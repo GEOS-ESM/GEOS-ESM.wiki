@@ -15,5 +15,5 @@ Those are all the different compiler and mpi combos that have been used to build
 # How to modify the Makefile to link to baselibs
 We need to tell the makefile two things, where the include directory is and where the lib directory is. For simplicity in your makefile you can define a variable that points to the base path of the Baselibs like so:
 ```
-BASEDIR = discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux
+BASEDIR = /discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux
 ```
