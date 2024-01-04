@@ -19,7 +19,11 @@ BASEDIR = /discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-li
 ```
 Next somewhere in your makefile is a line that defines the libraries and include directories that need to be used when compiling and linking, the details of this will depend on the makefile. However, the include directory for NetCDF (assuming you defined BASEDIR) is:
 ```
-${BASEDIR}/include/netcdf
+$(BASEDIR)/include/netcdf
+```
+So in your makefile you could have something like this:
+```
+INC = -I$(BASEDIR)/include/netcdf
 ```
 The libraries are more complicated but luckily NetCDF has a command to tell you want needs linked. You can run this executable in baselibs and I will use the same baselibs I have using as an example. Run this executable with this option:
 ```
@@ -30,7 +34,10 @@ This will literally tell you what you need to link to in terms of libraries and 
 /discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/bin/nf-config --flibs
 -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lnetcdff -lnetcdf -lm -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lnetcdf -ljpeg -lmfhdf -ldf -ljpeg -lhdf5_hl -lhdf5 -lm -lbz2 -lxml2 -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lsz -ljpeg -lgpfs -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lcurl -lssl -lcrypto -lssl -lcrypto -lz -lm -pthread -ldl -lm -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lcurl -lssl -lcrypto -lssl -lcrypto -lz -lm -pthread
 ```
-What is spits out is what you literally paste in your Makefile for the link libraries.
+What is spits out is what you literally paste in your Makefile for the link libraries. I.E.
+```
+LIB = -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lnetcdff -lnetcdf -lm -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lnetcdf -ljpeg -lmfhdf -ldf -ljpeg -lhdf5_hl -lhdf5 -lm -lbz2 -lxml2 -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lsz -ljpeg -lgpfs -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lcurl -lssl -lcrypto -lssl -lcrypto -lz -lm -pthread -ldl -lm -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lcurl -lssl -lcrypto -lssl -lcrypto -lz -lm -pthread
+```
 
 Finally note that since our baselibs our build with parallel netcdf you must use the mpi wrapped compiler. Somewhere in your makefile it defines the compiler. You might see something like this if using gfortran:
 ```
