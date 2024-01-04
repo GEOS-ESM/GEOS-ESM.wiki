@@ -10,3 +10,7 @@ If you look in any one of the baselibs in the previous path you will notice that
 gfortran_12.1.0-openmpi_4.1.3-SLES12/     gfortran_12.3.0-openmpi_5.0.0-SLES15/     ifort_2021.6.0-intelmpi_2021.6.0-SLES12/  nagfor_7.1-7141-openmpi_4.1.6-SLES12/
 gfortran_12.3.0-openmpi_4.1.6-SLES15/     ifort_2021.6.0-intelmpi_2021.10.0-SLES15/ ifort_2021.6.0-openmpi_4.1.6-SLES15/
 ```
+Those are all the different compiler and mpi combos that have been used to build this version of baselibs. The SLES12 is used if you are running on the older skylake/casecade lake nodes. SLES15 is the new million nodes. So pick the one you want based on the one you pick those are modules you would need to use to build and link your code. So if you chose `gfortran_12.1.0-openmpi_4.1.3-SLES12`, you would need to load the gfortran 12.1.0 and openmpi 4.1.3 modules before building or linking. Once you have decided what baselibs you want and compilers that would need you will need to modify the makefile.
+
+# How to modify the Makefile to link to baselibs
+We need to tell the makefile two things, where the include directory is and where the lib directory is
