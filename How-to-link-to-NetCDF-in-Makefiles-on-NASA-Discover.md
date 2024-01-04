@@ -48,4 +48,6 @@ or
 ```
 FC = gfortran
 ```
+Or something else.
 Either way you must replace gfortran with mpif90. 
+If you are using intel in would be replace ifort with mpiifort
