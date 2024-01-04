@@ -30,3 +30,14 @@ This will literally tell you what you need to link to in terms of libraries and 
 /discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/bin/nf-config --flibs
 -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lnetcdff -lnetcdf -lm -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lnetcdf -ljpeg -lmfhdf -ldf -ljpeg -lhdf5_hl -lhdf5 -lm -lbz2 -lxml2 -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lsz -ljpeg -lgpfs -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lcurl -lssl -lcrypto -lssl -lcrypto -lz -lm -pthread -ldl -lm -L/discover/swdev/gmao_SIteam/Baselibs/ESMA-Baselibs-7.17.0/x86_64-pc-linux-gnu/gfortran_12.1.0-openmpi_4.1.3-SLES12/Linux/lib -lcurl -lssl -lcrypto -lssl -lcrypto -lz -lm -pthread
 ```
+What is spits out is what you literally paste in your Makefile for the link libraries.
+
+Finally note that since our baselibs our build with parallel netcdf you must use the mpi wrapped compiler. Somewhere in your makefile it defines the compiler. You might see something like this if using gfortran:
+```
+F90 = gfortran
+```
+or
+```
+FC = gfortran
+```
+Either way you must replace gfortran with mpif90. 
