@@ -9,3 +9,5 @@ The starting point for this and all the topography I have prepared is a 30s file
 
 # Create Working Directory
 Create a directory where you will run the workflow and copy the `generate_topo.sh` script from the `utilities` directory.
+
+# Modify `generate_topo.sh`
