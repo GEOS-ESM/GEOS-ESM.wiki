@@ -15,9 +15,31 @@ In `generate_topo.sh` modify line 13 to point to the `bin` directory of the inst
 
 At line 49 we start the loop. There are 4 programs run in this loop. Line 56 to 60 makes a directory for the particular resolution's output. 
 
-Lines 61 to 74 makes the input and runs `generate_scrip_cube.x`. This program generates a scrip representation of the cubed-sphere grid in a scrip format, which is needed for the next step. 
+Lines 61 to 74 makes the input and runs `generate_scrip_cube.x`. This program generates a scrip representation of the cubed-sphere grid in a scrip format, which is needed for the next step. In the scrip format each  Note this also makes a set of cubed-sphere coordinates in the "GEOSS" format (where the face is an explicit variable). This is not needed so that file is not used. Here is an example start of the script files for c720:
+```
+netcdf PE720x4320-CF {
+dimensions:
+        grid_size = 3110400 ;
+        grid_corners = 4 ;
+        grid_rank = 1 ;
+variables:
+        int grid_dims(grid_rank) ;
+        int grid_imask(grid_size) ;
+                grid_imask:units = "unitless" ;
+        double grid_center_lon(grid_size) ;
+                grid_center_lon:units = "degrees" ;
+        double grid_center_lat(grid_size) ;
+                grid_center_lat:units = "degrees" ;
+        double grid_corner_lon(grid_size, grid_corners) ;
+                grid_corner_lon:units = "degrees" ;
+        double grid_corner_lat(grid_size, grid_corners) ;
+                grid_corner_lat:units = "degrees" ;
+        double grid_area(grid_size) ;
+                grid_area:units = "radians^2" ;
+```
+It just defines the grid centers and corners for each cell as 1D arrays.
 
-Next on lines 75 to 80, the program `cube_to_target.x` is run. This takes that intermediate c3000 files and regrids to the target resolution. This will produce 1 file that has the smoothed topography, the variances, and the ridge data in a scrip format.
+Next on lines 75 to 80, the program `cube_to_target.x` is run. This takes that intermediate c3000 files and regrids to the target resolution. This will produce 1 file that has the smoothed topography, the variances, and the ridge data in a scrip format. The output files will have a funky name, for c720 here it is: `PEx4320-CF_gmted_intel_nc3000_Laplace0013_noleak_20241119.nc`. The code likes to append the date the file was created to the file name.
 
 Line 87 runs a python script that takes the output file and generates the `gwd_internal_rst` from it. This is the extra ridge data needed by the NCAR GWD scheme which we treat as a restart file.
 Line 88 runs a Fortran program that takes the output file and creates 3 files in Fortran binary format that GEOS expects. One is the topography, the 2nd is the GWD variance, the 3rd is the TURB variance.
