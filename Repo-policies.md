@@ -63,3 +63,25 @@ https://semver.org/
 
 > [!NOTE]  
 > Actual **Release Tags** should start with a "v". For example, `v2.7.0` is semantic version `2.7.0`
+
+> [!NOTE]  
+> 3.2.11 > 3.2.10  
+> 3.2.11 > 3.1.25  
+> 3.2.11 > 2.17.188
+
+### Pre-release label
+
+![semver-2](https://github.com/user-attachments/assets/dd5e8054-712c-4159-8e6a-34a68f47af0a)
+
+> [!CAUTION]  
+> 3.2.11-beta < 3.2.11
+
+> [!CAUTION]
+> A prerelease version indicates that the version is unstable and might not satisfy the intended compatibility requirements as denoted by its associated normal version.
+
+### Hot fixes
+
+![semver-3](https://github.com/user-attachments/assets/d3c82ca8-e504-410e-b8c7-fc90892e74de)
+
+> [!CAUTION]
+> A hotfix may interfere with tag sequencing: 3.2.11+hotfix.1 > 3.2.12, as 3.2.12 may not include the hotfix
