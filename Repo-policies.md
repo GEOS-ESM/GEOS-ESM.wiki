@@ -42,7 +42,7 @@
 
 | Tag | Naming convention | Purpose |
 | -- | -- | -- |
-| Release | `vM.m.p` | Follows semantic versioning. Typically on branch `main` |
+| Release | `vM.m.p` | Follows [semantic versioning](#using-semantic-versioning). Typically on branch `main` |
 | Release candidate | `vM.m.p-rc.#` | An optional tag used for testing before `vM.m.p` <br> Typically on `main` as well |
 | Alpha/Beta | `vM.m.p-alpha.#` <br> `vM.m.p-beta.#` | Alpha is a very early version of a release tag <br> Beta tags are somewhat more mature, but not at the stage of release candidates |
 | Hotfixes | `vM.m.p` <br> `vM.m.p+hotfix.#` (when `p+1` exists) | Always used for tagging hot fixes |
@@ -50,3 +50,16 @@
 
 > [!NOTE]  
 > The `components.yaml` of tagged fixtures should never point to branches
+
+# Appendix
+
+## Using semantic versioning
+
+https://semver.org/
+
+### Major/minor/patch
+
+![semver-1](https://github.com/user-attachments/assets/888fe96c-34e1-46e6-8a2d-e03cd96cce4c)
+
+> [!NOTE]  
+> Actual **Release Tags** should start with a "v". For example, `v2.7.0` is semantic version `2.7.0`
