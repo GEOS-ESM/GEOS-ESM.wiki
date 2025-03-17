@@ -1,6 +1,8 @@
+# Roles and privileges access
+
 # Branches
 
-## Branch Types
+## Branch Categories
 
 | Branch Type | Security Level | Longevity | Purpose |
 | -- | -- | -- | -- |
@@ -9,7 +11,7 @@
 | feature | Unprotected | Transient | Feature branches are deleted once a pull request is merged into develop |
 
 > [!NOTE]  
-> First line of a pull request should be `Fixes $num`. This enables issue `$num` to be automatically closed.
+> First line of a pull request should be of the form `Fixes #123`. This enables issue `123` to be automatically closed.
 
 ## Branch Naming
 
@@ -42,10 +44,10 @@
 
 | Tag | Naming convention | Purpose |
 | -- | -- | -- |
-| Release | `vM.m.p` | Follows [semantic versioning](#using-semantic-versioning). Typically on branch `main` |
+| Release | `vM.m.p` | A formal release of a package following [semantic versioning](#using-semantic-versioning). Typically on branch `main` |
 | Release candidate | `vM.m.p-rc.#` | An optional tag used for testing before `vM.m.p` <br> Typically on `main` as well |
 | Alpha/Beta | `vM.m.p-alpha.#` <br> `vM.m.p-beta.#` | Alpha is a very early version of a release tag <br> Beta tags are somewhat more mature, but not at the stage of release candidates |
-| Hotfixes | `vM.m.p` <br> `vM.m.p+hotfix.#` (when `p+1` exists) | Always used for tagging hot fixes |
+| Hotfixes | `vM.m.p` <br> `vM.m.p+hotfix.#` | Preferred form <br> Alternate form, when `p+1` exists |
 | Experimental | `$feature/xM.m.p` | `$feature` - name of the feature branch <br> When working on feature branches, an experimental tag may be necessary before running long experiments <br> **Should be deleted** when corresponding feature branch is deleted |
 
 > [!NOTE]  
