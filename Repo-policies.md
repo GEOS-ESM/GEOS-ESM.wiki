@@ -11,7 +11,7 @@
 | system  | `develop` | Unprotected    | Transient | `???`                         | `???` |
 | feature | `feature` | Unprotected    | Transient | `feature/[$repo/]$num-$descr` | Used to develop specific enhancement features |
 | bugfix  | `feature` | Unprotected    | Transient | `bugfix/[$repo/]$num-$descr`  | Used for implementing bug fixes |
-| hotfix  | `feature` | Unprotected    | Transient | `hotfix/[$repo/]$num-$descr`  | Used for hot fixes, a special form of bug fixes <br>  applicable to older releases currently used in production |
+| hotfix  | `feature` | Unprotected    | Transient | `hotfix/[$repo/]$num-$descr`  | Used for hot fixes, a special form of bug fixes applicable to older releases currently used in production |
 
 > [!NOTE]  
 > `$repo` - Repository name (optional). Used to anchor issue number. This is only needed when creating companion branches in other repositories  
