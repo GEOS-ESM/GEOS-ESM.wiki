@@ -1,4 +1,15 @@
-# Roles and privileges access
+# Roles and privileged access
+
+| Who                    | Provileges |
+| ---------------------- | ---------- |
+| Anyone with a pulse    | Can view and clone our repositories |
+| Generic GitHub user    | Can fork to own org/account, open issues, and make pull requests |
+| People on GEOS-ESM org | Can push to non-protected branches on GEOS-ESM org |
+| GMAO gatekeepers       | Can approve pull requests onto *protected* branches |
+| GEOS-ESM org admins    | Can walk on water :-) |
+
+> [!NOTE]
+> People on GEOS-ESM org - GMAO staff and pre-approved outside collaborators
 
 # Branches
 
