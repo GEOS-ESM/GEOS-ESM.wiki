@@ -9,7 +9,7 @@
 | GEOS-ESM org admins    | Can walk on water :-) |
 
 > [!NOTE]
-> People on GEOS-ESM org - GMAO staff and pre-approved outside collaborators
+> People on GEOS-ESM org: GMAO staff and pre-approved outside collaborators
 
 # Branches
 
