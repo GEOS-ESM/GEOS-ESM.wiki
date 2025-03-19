@@ -53,9 +53,10 @@
 | Alpha/Beta        | `vM.m.p-alpha.#` <br> `vM.m.p-beta.#` | Alpha is a very early version of a release tag <br> Beta tags are somewhat more mature, but not at the stage of release candidates |
 | Hotfixes          | `vM.m.p` <br> `vM.m.p+hotfix.#` | Preferred form <br> Alternate form, when `p+1` exists |
 | Experimental      | `$feature/xM.m.p` | `$feature` - name of the feature branch <br> When working on feature branches, an experimental tag may be necessary before running long experiments <br> **Should be deleted** when corresponding feature branch is deleted |
+| System            | See [Ops tags](#ops-tags) | |
 
 > [!NOTE]  
-> The `components.yaml` of tagged fixtures should never point to branches
+> The `components.yaml` of tagged fixtures should **never** point to branches
 
 # Ops branches and tags
 
