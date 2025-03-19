@@ -19,13 +19,13 @@
 | --      | --        | --             | --        | --                            | --      |
 | main    | `main`    | Protected      | Permanent | `main`                        | This is where release tags are issued from |
 | develop | `develop` | Protected      | Permanent | `develop`                     | This is where candidate releases are accumulated |
-| system  | `develop` | Unprotected    | Transient | `system/GEOS-FP/develop`      | This is where operational edits are collected |
+| system  | `develop` | Protected      | Permanent | [See below](ops_branches)     | |
 | feature | `feature` | Unprotected    | Transient | `feature/[$repo/]$num_$descr` | Used to develop specific enhancement features |
 | bugfix  | `feature` | Unprotected    | Transient | `bugfix/[$repo/]$num-$descr`  | Used for implementing bug fixes |
 | hotfix  | `feature` | Unprotected    | Transient | `hotfix/[$repo/]$num-$descr`  | Used for hot fixes, a special form of bug fixes applicable to older releases currently used in production |
 
 > [!NOTE]  
-> `$repo` - Repository name (optional). Used to anchor issue number. This is only needed when creating companion branches in other repositories  
+> `$repo` - Repository name (optional). This is only needed, to anchor issue number, when creating companion branches in other repositories  
 > `$num` - issue number  
 > `$descr` - description
 
@@ -46,16 +46,34 @@
 
 ## Tag naming
 
-| Tag | Naming convention | Purpose |
-| -- | -- | -- |
-| Release | `vM.m.p` | A formal release of a package following [semantic versioning](#using-semantic-versioning). Typically on branch `main` |
-| Release candidate | `vM.m.p-rc.#` | An optional tag used for testing before `vM.m.p` <br> Typically on `main` as well |
-| Alpha/Beta | `vM.m.p-alpha.#` <br> `vM.m.p-beta.#` | Alpha is a very early version of a release tag <br> Beta tags are somewhat more mature, but not at the stage of release candidates |
-| Hotfixes | `vM.m.p` <br> `vM.m.p+hotfix.#` | Preferred form <br> Alternate form, when `p+1` exists |
-| Experimental | `$feature/xM.m.p` | `$feature` - name of the feature branch <br> When working on feature branches, an experimental tag may be necessary before running long experiments <br> **Should be deleted** when corresponding feature branch is deleted |
+| Tag               | Naming convention | Purpose |
+| ----------------- | ----------------- | -- |
+| Release           | `vM.m.p`          | A formal release of a package following [semantic versioning](#using-semantic-versioning). Typically on branch `main` |
+| Release candidate | `vM.m.p-rc.#`     | An optional tag used for testing before `vM.m.p` <br> Typically on `main` as well |
+| Alpha/Beta        | `vM.m.p-alpha.#` <br> `vM.m.p-beta.#` | Alpha is a very early version of a release tag <br> Beta tags are somewhat more mature, but not at the stage of release candidates |
+| Hotfixes          | `vM.m.p` <br> `vM.m.p+hotfix.#` | Preferred form <br> Alternate form, when `p+1` exists |
+| Experimental      | `$feature/xM.m.p` | `$feature` - name of the feature branch <br> When working on feature branches, an experimental tag may be necessary before running long experiments <br> **Should be deleted** when corresponding feature branch is deleted |
 
 > [!NOTE]  
 > The `components.yaml` of tagged fixtures should never point to branches
+
+# Ops branches and tags
+
+## Ops branches
+These are **protected** branches that are **permanent**, and are used to collect operations specific changes. These are meant to replace the following old style CVS tags, 
+| Old style CVS tag | Git branch |
+| --                | --         |
+| GEOS-FP           | `system/GEOS-FP/develop` |
+| GEOS-IT           | `system/GEOS-IT/develop` |
+| M21C              | `system/M21C/develop` |
+
+## Ops tags
+These are meant to replace the following old style CVS tags
+| Old style CVS tag          | Git release tag |
+| --                         | --         |
+| `GEOSadas-5.30.3`          | `v5.30.3` (fixture) <br> `system/GEOS-FP/v5.30.3` (product) |
+| `rt-GEOSadas-5.30.3-x0047` | `system/GEOS-FP/x0047` |
+| `M21C_adas-5.30.1`         | `system/M21C/v5.30.1` |
 
 # Appendix
 
