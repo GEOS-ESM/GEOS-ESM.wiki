@@ -15,14 +15,14 @@
 
 ## Branch categories, naming etc.
 
-| Branch  | Category  | Security       | Longevity | Naming Convention             | Purpose |
-| --      | --        | --             | --        | --                            | --      |
-| main    | `main`    | Protected      | Permanent | `main`                        | This is where release tags are issued from |
-| develop | `develop` | Protected      | Permanent | `develop`                     | This is where candidate releases are accumulated |
+| Branch  | Category  | Security       | Longevity | Naming Convention                 | Purpose |
+| --      | --        | --             | --        | --                                | --      |
+| main    | `main`    | Protected      | Permanent | `main`                            | This is where release tags <br> are issued from |
+| develop | `develop` | Protected      | Permanent | `develop`                         | This is where candidate releases <br> are accumulated |
 | system  | `develop` | Protected      | Permanent | See [Ops branches](#ops-branches) | |
-| feature | `feature` | Unprotected    | Transient | `feature/[<repo>/]#<num>_<descr>` | Used to develop specific enhancement features |
+| feature | `feature` | Unprotected    | Transient | `feature/[<repo>/]#<num>_<descr>` | Used to develop specific enhancement <br> features |
 | bugfix  | `feature` | Unprotected    | Transient | `bugfix/[<repo>/]#<num>-<descr>`  | Used for implementing bug fixes |
-| hotfix  | `feature` | Unprotected    | Transient | `hotfix/[<repo>/]#<num>-<descr>`  | Used for hot fixes, a special form of bug fixes applicable to older releases currently used in production |
+| hotfix  | `feature` | Unprotected    | Transient | `hotfix/[<repo>/]#<num>-<descr>`  | Used for hot fixes, a special form of <br> bug fixes applicable to older releases <br> currently used in production |
 
 > [!NOTE]  
 > `<repo>` - Repository name (optional). This is only needed, to anchor issue number, when creating companion branches in other repositories  
